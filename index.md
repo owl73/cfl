@@ -7,11 +7,14 @@ nav_order: 1
 **Central florida mutual aid**
 
 [Link tree](https://linktr.ee/CFLMutualAid)
+
 Join us:
 [Sign up](https://form.jotform.com/230704466839059)
+
 support us:
 [Solidarity fund](https://givebutter.com/CFLMA)
 [Trans safety fund](http://givebutter.com/trans-safety)
+
 follow us:
 [Insta](https://instagram.com/cflmutualaid)
 [Facebook](https://www.facebook.com/groups/1600234456800812)
@@ -30,3 +33,5 @@ Mutual aid traditionally refers to an organizational model where community membe
 1. addressing material needs while analyzing why these needs aren't already met.
 2. building solidarity and strengthening social movements.
 3. participatory. Mutual aid does not discriminate between those "deserving" and "undeserving" of care.
+
+[Dean Spade's "Mutual Aid"](https://theanarchistlibrary.org/library/dean-spade-mutual-aid)
