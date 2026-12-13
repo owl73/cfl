@@ -1,7 +1,13 @@
 # About the org
+We are a mutual aid group working out of the central florida regon. This includes the counties Orange Seminole...
 
-This is a blurb about the org. Here is where the org's information would go! Lets hear it. Go ahead. 
+We opperate using the sociocratic system with different levels of circles for delegation of projects. You can read
+more about sociocracy [here](https://www.sociocracyforall.org/sociocracy/). 
 
-## **Important** people
-### Liv
-Liv is the most important of people, and also the *only* person
+## Projects
+
+### Grub Club
+
+### Tool Library
+
+### Meshtastic
