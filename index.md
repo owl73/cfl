@@ -19,6 +19,8 @@ follow us:
 [Insta](https://instagram.com/cflmutualaid)
 [Facebook](https://www.facebook.com/groups/1600234456800812)
 
+Email us at cfl@mutualaid.community
+
 ## We are...
 A group devoted to helping each other across the central florida regon by
 1. Sharing resources
