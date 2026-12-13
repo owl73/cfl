@@ -8,6 +8,6 @@ more about sociocracy [here](https://www.sociocracyforall.org/sociocracy/).
 
 ### Grub Club
 
-### Tool Library
+### [Tool Library](./tools.md)
 
 ### Meshtastic
