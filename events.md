@@ -1,7 +1,5 @@
 # Upcomming events
 
-You can find regular updates on our 
-
 | **Month** | **Date** | **EVENT** |
 | --- | --- | --- |
 | December | 19 | Tool Library Open (TL) |
