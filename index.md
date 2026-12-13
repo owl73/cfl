@@ -3,8 +3,7 @@ title: Home
 has_children: true
 nav_order: 1
 ---
-# CFLMA
-**Central florida mutual aid**
+# CFLMA: Central Florida Mutual Aid
 
 [Link tree](https://linktr.ee/CFLMutualAid)
 
@@ -16,8 +15,8 @@ support us:
 [Trans safety fund](http://givebutter.com/trans-safety)
 
 follow us:
-[Insta](https://instagram.com/cflmutualaid)
-[Facebook](https://www.facebook.com/groups/1600234456800812)
+![logo](./instagram.png)[Insta](https://instagram.com/cflmutualaid)
+![logo2](./facebook.png)[Facebook](https://www.facebook.com/groups/1600234456800812)
 
 Email us at cfl@mutualaid.community
 
