@@ -14,11 +14,11 @@ support us:
 [Solidarity fund](https://givebutter.com/CFLMA)
 [Trans safety fund](http://givebutter.com/trans-safety)
 
-follow us:
-<!-- <img src="./instagram.png" alt="insta logo" width="200"> -->
+follow us: 
 [Insta](https://instagram.com/cflmutualaid)  
-<!-- <img src="./facebook.png" alt="fb logo" width="200"> -->
 [Facebook](https://www.facebook.com/groups/1600234456800812)
+<!-- <img src="./instagram.png" alt="insta logo" width="200"> -->
+<!-- <img src="./facebook.png" alt="fb logo" width="200"> -->
 
 Email us at cfl@mutualaid.community
 
