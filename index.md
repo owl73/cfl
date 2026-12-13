@@ -10,12 +10,12 @@ nav_order: 1
 Join us:
 [Sign up](https://form.jotform.com/230704466839059)
 
-support us:
-[Solidarity fund](https://givebutter.com/CFLMA)
+support us:  
+[Solidarity fund](https://givebutter.com/CFLMA)  
 [Trans safety fund](http://givebutter.com/trans-safety)
 
-follow us: 
-[Insta](https://instagram.com/cflmutualaid)  
+follow us:  
+[Insta](https://instagram.com/cflmutualaid) 
 [Facebook](https://www.facebook.com/groups/1600234456800812)
 <!-- <img src="./instagram.png" alt="insta logo" width="200"> -->
 <!-- <img src="./facebook.png" alt="fb logo" width="200"> -->
