@@ -1,3 +1,9 @@
-remote_theme: pages-themes/slate@v0.2.0
-plugins:
-- jekyll-remote-theme
+title: CFLMA
+description: Mutual Aid
+baseurl: "/cfl" # the subpath of your site, e.g. /blog
+url: "https://owl73.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+
+
+
+remote_theme: pmarsceill/just-the-docs
+color_scheme: dark
